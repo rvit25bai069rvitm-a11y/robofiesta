@@ -1,0 +1,11 @@
+{
+  "name": "robofiesta-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix my-robofiesta run dev",
+    "build": "npm --prefix my-robofiesta run build",
+    "start": "npm --prefix my-robofiesta run start",
+    "lint": "npm --prefix my-robofiesta run lint"
+  }
+}
