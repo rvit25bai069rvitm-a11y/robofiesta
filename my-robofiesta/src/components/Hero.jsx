@@ -1,0 +1,165 @@
+"use client";
+
+import Countdown from "@/components/Countdown";
+import StarBorder from "@/components/StarBorder";
+import { EVENT_DATE_ISO } from "@/lib/constants";
+import Image from "next/image";
+export default function Hero() {
+  return (
+    <section
+      id="home"
+      className="relative z-[1] overflow-hidden pt-16 pb-16 md:pt-20 md:pb-20 lg:pt-24">
+      <div className="mx-auto max-w-7xl px-2 md:px-6">
+        <div className="flex flex-col items-center gap-5 md:flex-row md:items-start">
+          
+          {/* Left Content */}
+          <div className="flex-1">
+            <div className="flex justify-start">
+              <Image
+                src="/img/logo.png"
+                alt="RoboFiesta 2025 Logo"
+                width={500}
+                height={56}
+                className="h-auto w-full max-w-md md:max-w-none"
+                priority
+              />
+            </div>
+            <p className="mt-4 text-lg text-white/80 md:text-xl">
+              RoboFiesta 2025 — A Tech event celebrating AI, Robotics, and Tech.
+            </p>
+            <p className="mt-2 text-white/70">
+              Oct 25 & 26, 2025 | Bengaluru, India
+            </p>
+            
+            {/* Our Sponsors Section (responsive) */}
+            <div className="mt-6 md:mt-8">
+              <h3 className="font-orbitron text-center text-base md:text-lg font-bold text-white/90 mb-4">
+                Our Sponsors
+              </h3>
+
+              <div className="glass p-3 md:p-5 rounded-xl border border-[var(--neon)]/30 overflow-hidden">
+                <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+                  {/* Raja Skoda */}
+                  <div className="flex-shrink-0 w-32 sm:w-40 md:w-48 flex items-center justify-center px-2">
+                    <Image
+                      src="/img/RAJA SKODA.pdf (200 x 40 px).png"
+                      alt="Raja Skoda"
+                      width={200}
+                      height={40}
+                      className="w-full h-auto object-contain"
+                    />
+                  </div>
+                  <span className="hidden sm:block text-white/40 text-2xl">×</span>
+                  {/* BMCW / sec */}
+                  <div className="flex-shrink-0 w-32 sm:w-40 md:w-48 flex items-center justify-center px-2">
+                    <Image
+                      src="/img/sec.png"
+                      alt="Sponsor"
+                      width={160}
+                      height={36}
+                      className="w-full h-auto object-contain"
+                    />
+                  </div>
+                  <span className="hidden sm:block text-white/40 text-2xl">×</span>
+
+                  {/* Networkers Home */}
+                  <div className="flex-shrink-0 w-40 sm:w-48 md:w-56 flex items-center justify-center px-2">
+                    <Image
+                      src="/img/new.png"
+                      alt="Networkers Home"
+                      width={220}
+                      height={44}
+                      className="w-full h-auto object-contain"
+                    />
+                  </div>
+
+                  
+
+                  
+
+
+                  
+
+                </div>
+              </div>
+            </div>
+          </div>
+          
+
+          {/* Right Card */}
+          <div className="w-full flex-1">
+            <div className="glass p-6 text-center md:p-10 relative">
+
+
+              <div className="neon-subtitle mt-2 font-orbitron text-3xl font-extrabold md:text-5xl flex items-center justify-center gap-2">
+                Stand-up Show + DJ Night
+              </div>
+              
+              <div className="mt-6 grid grid-cols-3 gap-3">
+                <div className="glass py-3">
+                  <div className="text-xs text-white/60">Date</div>
+                  <div className="font-semibold">25 Nov</div>
+                </div>
+                <div className="glass py-3">
+                  <div className="text-xs text-white/60">Time</div>
+                  <div className="font-semibold">5:30-7 PM</div>
+                </div>
+                <div className="relative glass p-3 border-2 border-yellow-400/60 text-center rounded-md bg-gradient-to-br from-yellow-500/10 to-orange-500/10 shadow-[0_0_20px_rgba(250,204,21,0.3)] animate-pulse">
+
+                  <div className="font-black text-lg text-yellow-400" style={{ filter: 'drop-shadow(0 0 8px rgba(250, 204, 21, 0.7))' }}>
+                    <span className="text-lg">₹234</span>
+                  </div>
+
+                  <style jsx>{`
+                    @keyframes shakeY {
+                      0% { transform: translateY(0); }
+                      25% { transform: translateY(-2px); }
+                      50% { transform: translateY(2px); }
+                      75% { transform: translateY(-2px); }
+                      100% { transform: translateY(0); }
+                    }
+
+                    .shakeY {
+                      display: inline-block;
+                      animation: shakeY 1s infinite ease-in-out;
+                    }
+                  `}</style>
+                </div>
+
+              </div>
+
+              {/* Countdown to Stand-up Show */}
+              <div className="mt-3 flex flex-col items-center justify-center">
+                <div className="text-sm text-white/100 mb-1 uppercase tracking-wider">Starts in</div>
+                <div className="w-full max-w-xl">
+                  <Countdown targetDate="2025-11-25T17:30:00" />
+                </div>
+              </div>
+              <br />
+              <div className="mb-4 p-2 bg-gradient-to-r from-red-600/20 via-orange-500/20 to-red-600/20 border border-red-500/40 rounded-lg text-center">
+                  <p className="text-xs md:text-sm font-bold text-red-300 animate-pulse">
+                    ⚡ Get free DJ concert tickets and free Monster drink. Don't miss out!
+                  </p>
+                </div>
+              <div className="mt-8">
+                <StarBorder
+                  as="a"
+                  href="https://forms.gle/uDUewcommKdzK7A89"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-base md:text-lg font-bold"
+                  color="var(--neon)"
+                  speed="1.5s"
+                >
+                  <span className="flex flex-col items-center">
+                    <span>BUY TICKETS!!!</span>
+                  </span>
+                </StarBorder>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
